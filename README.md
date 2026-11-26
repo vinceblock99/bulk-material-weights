@@ -1,9 +1,9 @@
 # bulk-material-weights
 
-**63 published weights per cubic yard from 40 sources, plus 1 general estimate, and 64 list prices from 17 US suppliers, for gravel, crushed stone, sand, soil, mulch, asphalt and concrete.**
+**66 published weights per cubic yard from 42 sources, plus 1 general estimate, and 64 list prices from 17 US suppliers, for gravel, crushed stone, riprap, sand, soil, mulch, asphalt and concrete.**
 Every row carries the URL it was read from and the date it was read. Site Measure does not average, adjust or estimate any figure; where a publisher states its own average, or a row is a general estimate, the row says so.
 
-This is the data behind [Site Measure](https://site-measure.com), a set of free material calculators. Last recorded row: 2026-11-19.
+This is the data behind [Site Measure](https://site-measure.com), a set of free material calculators. Last recorded row: 2026-11-25.
 
 ## Why this exists
 
@@ -13,7 +13,7 @@ This is the data behind [Site Measure](https://site-measure.com), a set of free 
 
 | File | Rows | What it holds |
 | --- | --- | --- |
-| [`data/bulk-density.csv`](data/bulk-density.csv) · [`.json`](data/bulk-density.json) | 64 | Published weights, normalised to lb/ft³, lb/yd³ and US tons/yd³ beside the figure as printed |
+| [`data/bulk-density.csv`](data/bulk-density.csv) · [`.json`](data/bulk-density.json) | 67 | Published weights, normalised to lb/ft³, lb/yd³ and US tons/yd³ beside the figure as printed |
 | [`data/gravel-prices.csv`](data/gravel-prices.csv) · [`.json`](data/gravel-prices.json) | 64 | Bulk gravel list prices, per ton or per cubic yard as quoted |
 | [`datapackage.json`](datapackage.json) | | Column names, types and descriptions ([Frictionless Data Package](https://specs.frictionlessdata.io/data-package/)) |
 
@@ -24,7 +24,7 @@ This is the data behind [Site Measure](https://site-measure.com), a set of free 
 | `id` | Stable row identifier. |
 | `supplier` | Organisation that published the figure. |
 | `material` | Product name as the source writes it. |
-| `family` | gravel, landscape, base, sand or dirt are loose material as delivered; asphalt is compacted in place; concrete is placed; mulch is organic and sold by volume. |
+| `family` | gravel, landscape, base, sand or dirt are loose material as delivered; asphalt is compacted in place; concrete is placed; riprap is placed stone with its voids, from highway agencies’ estimating figures; mulch is organic and sold by volume. |
 | `basis` | published: a figure the source prints for the material. general-estimate: a starting value, not a product weight. |
 | `published_value` | The figure exactly as published. |
 | `published_unit` | Unit the source used: lb/yd3, lb/ft3, kg/m3, ton/yd3 (US short tons) or lb/yd2-in (paving spread rate). |
@@ -53,7 +53,7 @@ This is the data behind [Site Measure](https://site-measure.com), a set of free 
 
 ## Three things to know before you use a row
 
-1. **Families are not interchangeable.** `gravel`, `landscape`, `base`, `sand`, `dirt`, `asphalt`, `mulch`, `concrete`. Asphalt rows are compacted, in-place unit weights that highway agencies, an industry institute and a producer publish for estimating; concrete rows are placed concrete; mulch is sold by volume and its weight only matters for hauling. Do not average across families.
+1. **Families are not interchangeable.** `gravel`, `landscape`, `base`, `sand`, `dirt`, `asphalt`, `mulch`, `concrete`, `riprap`. Asphalt rows are compacted, in-place unit weights that highway agencies, an industry institute and a producer publish for estimating; concrete rows are placed concrete; riprap rows are highway departments’ estimating figures for stone in place, gaps included; mulch is sold by volume and its weight only matters for hauling. Do not average across families.
 2. **A weight belongs to its product.** Two yards selling “pea gravel” publish different weights. The `scope` column says what each figure covers.
 3. **Prices are list prices on the recorded date.** Delivery, tax and minimums are as `terms` states (several lists do not state them), and per-ton and per-yard prices are never converted into each other.
 
@@ -77,7 +77,7 @@ for r in pea:
 
 ## Cite it
 
-> Site Measure. “Bulk material weights and gravel prices, with sources.” Version 2026.11.25. https://site-measure.com/methodology
+> Site Measure. “Bulk material weights and gravel prices, with sources.” Version 2026.11.26. https://site-measure.com/methodology
 
 Machine-readable citation: [CITATION.cff](CITATION.cff). The data is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC-BY-4.0): reuse it for anything, with credit and a link. Each underlying figure remains its publisher’s; follow `source_url` to quote a supplier or agency directly.
 

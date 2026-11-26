@@ -41,6 +41,7 @@ Then `lb_per_yd3` = lb/ft³ × 27 and `us_tons_per_yd3` = lb/yd³ ÷ 2,000. One 
 | `gravel`, `landscape`, `base`, `sand`, `dirt` | Loose, as delivered or stockpiled, unless the row’s scope says otherwise |
 | `asphalt` | Compacted hot mix, in place: an estimating unit weight, not a delivered bulk density |
 | `concrete` | Placed, normal-weight concrete |
+| `riprap` | Placed stone with the gaps between stones included: estimating figures from highway departments |
 | `mulch` | Organic, sold by volume; weight matters only for hauling |
 
 Bulk density includes the voids between particles, so it is lower than the density of solid rock, and it moves with moisture, particle shape and grading. That is why two suppliers’ figures for a product with the same name differ, and why the rows are kept apart instead of averaged.

@@ -11,6 +11,7 @@ const FAMILIES = [
   "asphalt",
   "mulch",
   "concrete",
+  "riprap",
 ];
 const UNITS = ["lb/yd3", "lb/ft3", "kg/m3", "ton/yd3", "lb/yd2-in"];
 const PRICE_UNITS = ["ton", "yd3"];

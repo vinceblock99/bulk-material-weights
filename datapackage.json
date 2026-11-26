@@ -1,9 +1,9 @@
 {
   "name": "bulk-material-weights",
   "title": "Bulk material weights and gravel prices, with sources",
-  "description": "63 published bulk weights and 1 general estimate for gravel, stone, sand, soil, mulch, asphalt and concrete, and 64 published bulk gravel list prices from US suppliers. Every row carries the URL it was read from and the date it was read.",
+  "description": "66 published bulk weights and 1 general estimate for gravel, stone, riprap, sand, soil, mulch, asphalt and concrete, and 64 published bulk gravel list prices from US suppliers. Every row carries the URL it was read from and the date it was read.",
   "homepage": "https://site-measure.com/methodology",
-  "version": "2026.11.25",
+  "version": "2026.11.26",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -22,7 +22,7 @@
     {
       "name": "bulk-density-csv",
       "path": "data/bulk-density.csv",
-      "title": "63 published bulk weights and 1 general estimate",
+      "title": "66 published bulk weights and 1 general estimate",
       "format": "csv",
       "schema": {
         "fields": [
@@ -44,7 +44,7 @@
           {
             "name": "family",
             "type": "string",
-            "description": "gravel, landscape, base, sand or dirt are loose material as delivered; asphalt is compacted in place; concrete is placed; mulch is organic and sold by volume."
+            "description": "gravel, landscape, base, sand or dirt are loose material as delivered; asphalt is compacted in place; concrete is placed; riprap is placed stone with its voids, from highway agencies’ estimating figures; mulch is organic and sold by volume."
           },
           {
             "name": "basis",
@@ -102,7 +102,7 @@
     {
       "name": "bulk-density-json",
       "path": "data/bulk-density.json",
-      "title": "63 published bulk weights and 1 general estimate",
+      "title": "66 published bulk weights and 1 general estimate",
       "format": "json"
     },
     {

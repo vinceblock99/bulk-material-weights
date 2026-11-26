@@ -1022,5 +1022,53 @@
     "document_date": "",
     "recorded_date": "2026-11-19",
     "scope": "Data sheet revised October 2022, typical physical properties: “Unit Weight, ASTM C138: Approximately 140 lb/ft3”. ASTM C138 measures freshly mixed concrete; the sheet gives no cured weight."
+  },
+  {
+    "id": "iowadot-revetment",
+    "supplier": "Iowa DOT",
+    "material": "Class D and Class E revetment",
+    "family": "riprap",
+    "basis": "published",
+    "published_value": 110,
+    "published_unit": "lb/ft3",
+    "lb_per_ft3": 110,
+    "lb_per_yd3": 2970,
+    "us_tons_per_yd3": 1.485,
+    "source_url": "https://iowadot.gov/design-manual/chapter-1-general-information/1b-4-densities-use-estimating-quantities",
+    "document_date": "",
+    "recorded_date": "2026-11-25",
+    "scope": "Design Manual, Section 1B-4, densities for use in estimating quantities. An estimating figure for revetment stone in place, not a measurement of any one quarry’s rock."
+  },
+  {
+    "id": "sddot-riprap",
+    "supplier": "South Dakota DOT",
+    "material": "Riprap, for estimating",
+    "family": "riprap",
+    "basis": "published",
+    "published_value": 1.4,
+    "published_unit": "ton/yd3",
+    "lb_per_ft3": 103.7037,
+    "lb_per_yd3": 2800,
+    "us_tons_per_yd3": 1.4,
+    "source_url": "https://apps.sd.gov/HC65C2C/EBS/lettings/electronicplans/07M9_SectionE.pdf",
+    "document_date": "",
+    "recorded_date": "2026-11-25",
+    "scope": "The conversion two project bid documents use to estimate riprap. A project estimating factor, not a statewide specification."
+  },
+  {
+    "id": "tdot-machined-riprap",
+    "supplier": "Tennessee DOT",
+    "material": "Machined riprap, every class",
+    "family": "riprap",
+    "basis": "published",
+    "published_value": 1.75,
+    "published_unit": "ton/yd3",
+    "lb_per_ft3": 129.6296,
+    "lb_per_yd3": 3500,
+    "us_tons_per_yd3": 1.75,
+    "source_url": "https://www.tdot.tn.gov/PublicDocuments/DesignDivision/assistant_engineer_design/design/DrainManpdf/Chapter%2010.pdf",
+    "document_date": "",
+    "recorded_date": "2026-11-25",
+    "scope": "Drainage Manual, Table 10-6, conversion factors from cubic yards to tons. The heaviest agency figure we found; the chapter is dated 2012."
   }
 ]

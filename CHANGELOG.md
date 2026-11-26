@@ -2,6 +2,10 @@
 
 Dated by when the change was made. A **correction** fixes something that was wrong; an **update** adds or replaces rows that were not in error.
 
+## 2026-11-26
+
+- update · Added the `riprap` family: three highway departments’ figures for turning a volume of placed riprap into tons (Iowa DOT, South Dakota DOT, Tennessee DOT), each recorded 2026-11-25.
+
 ## 2026-11-25
 
 - First public release of the ledgers behind site-measure.com: weights for gravel, landscape rock, base, sand, soil, mulch, compacted asphalt and concrete, and bulk gravel list prices.
