@@ -400,22 +400,6 @@
     "scope": "Weight per yard listed for this California supplier's red lava, priced per cubic yard. Product-specific."
   },
   {
-    "id": "northbay-red-hills-lava",
-    "supplier": "North Bay Materials",
-    "material": "Lava Rock, Red Hills",
-    "family": "landscape",
-    "basis": "published",
-    "published_value": 1550,
-    "published_unit": "lb/yd3",
-    "lb_per_ft3": 57.4074,
-    "lb_per_yd3": 1550,
-    "us_tons_per_yd3": 0.775,
-    "source_url": "https://www.northbaymaterials.com/product-page/lava-rock-red-hills-gravel",
-    "document_date": "",
-    "recorded_date": "2026-09-24",
-    "scope": "Approximate weight per cubic yard for this Napa and Sonoma supplier's red lava, the heaviest lava figure recorded here. Approximate by the supplier's own wording."
-  },
-  {
     "id": "ows-decomposed-granite-1-4",
     "supplier": "Outdoor Warehouse Supply",
     "material": "Decomposed Granite, 1/4 inch minus",

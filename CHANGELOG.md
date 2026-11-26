@@ -5,6 +5,7 @@ Dated by when the change was made. A **correction** fixes something that was wro
 ## 2026-11-25
 
 - First public release of the ledgers behind site-measure.com: weights for gravel, landscape rock, base, sand, soil, mulch, compacted asphalt and concrete, and bulk gravel list prices.
+- update · Removed `northbay-red-hills-lava` (North Bay Materials, Red Hills lava rock, 1,550 lb/yd³) the same day: the product page it was read from no longer exists, so the figure cannot be checked at its source.
 
 ## Before the first release
 

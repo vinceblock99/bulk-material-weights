@@ -1,6 +1,6 @@
 # bulk-material-weights
 
-**64 published weights per cubic yard from 41 sources, plus 1 general estimate, and 64 list prices from 17 US suppliers, for gravel, crushed stone, sand, soil, mulch, asphalt and concrete.**
+**63 published weights per cubic yard from 40 sources, plus 1 general estimate, and 64 list prices from 17 US suppliers, for gravel, crushed stone, sand, soil, mulch, asphalt and concrete.**
 Every row carries the URL it was read from and the date it was read. Site Measure does not average, adjust or estimate any figure; where a publisher states its own average, or a row is a general estimate, the row says so.
 
 This is the data behind [Site Measure](https://site-measure.com), a set of free material calculators. Last recorded row: 2026-11-19.
@@ -13,7 +13,7 @@ This is the data behind [Site Measure](https://site-measure.com), a set of free 
 
 | File | Rows | What it holds |
 | --- | --- | --- |
-| [`data/bulk-density.csv`](data/bulk-density.csv) · [`.json`](data/bulk-density.json) | 65 | Published weights, normalised to lb/ft³, lb/yd³ and US tons/yd³ beside the figure as printed |
+| [`data/bulk-density.csv`](data/bulk-density.csv) · [`.json`](data/bulk-density.json) | 64 | Published weights, normalised to lb/ft³, lb/yd³ and US tons/yd³ beside the figure as printed |
 | [`data/gravel-prices.csv`](data/gravel-prices.csv) · [`.json`](data/gravel-prices.json) | 64 | Bulk gravel list prices, per ton or per cubic yard as quoted |
 | [`datapackage.json`](datapackage.json) | | Column names, types and descriptions ([Frictionless Data Package](https://specs.frictionlessdata.io/data-package/)) |
 
