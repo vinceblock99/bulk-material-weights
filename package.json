@@ -1,0 +1,12 @@
+{
+  "name": "bulk-material-weights",
+  "version": "2026.11.25",
+  "private": true,
+  "description": "Sourced weights per cubic yard for gravel, crushed stone, sand, soil, mulch, asphalt and concrete, and published US bulk gravel prices.",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "homepage": "https://site-measure.com/methodology",
+  "scripts": {
+    "test": "node test/validate.mjs"
+  }
+}

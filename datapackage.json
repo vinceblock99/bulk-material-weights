@@ -1,0 +1,175 @@
+{
+  "name": "bulk-material-weights",
+  "title": "Bulk material weights and gravel prices, with sources",
+  "description": "64 published bulk weights and 1 general estimate for gravel, stone, sand, soil, mulch, asphalt and concrete, and 64 published bulk gravel list prices from US suppliers. Every row carries the URL it was read from and the date it was read.",
+  "homepage": "https://site-measure.com/methodology",
+  "version": "2026.11.25",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Site Measure",
+      "path": "https://site-measure.com",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "bulk-density-csv",
+      "path": "data/bulk-density.csv",
+      "title": "64 published bulk weights and 1 general estimate",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Stable row identifier."
+          },
+          {
+            "name": "supplier",
+            "type": "string",
+            "description": "Organisation that published the figure."
+          },
+          {
+            "name": "material",
+            "type": "string",
+            "description": "Product name as the source writes it."
+          },
+          {
+            "name": "family",
+            "type": "string",
+            "description": "gravel, landscape, base, sand or dirt are loose material as delivered; asphalt is compacted in place; concrete is placed; mulch is organic and sold by volume."
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "published: a figure the source prints for the material. general-estimate: a starting value, not a product weight."
+          },
+          {
+            "name": "published_value",
+            "type": "number",
+            "description": "The figure exactly as published."
+          },
+          {
+            "name": "published_unit",
+            "type": "string",
+            "description": "Unit the source used: lb/yd3, lb/ft3, kg/m3, ton/yd3 (US short tons) or lb/yd2-in (paving spread rate)."
+          },
+          {
+            "name": "lb_per_ft3",
+            "type": "number",
+            "description": "Normalised to pounds per cubic foot."
+          },
+          {
+            "name": "lb_per_yd3",
+            "type": "number",
+            "description": "Normalised to pounds per cubic yard."
+          },
+          {
+            "name": "us_tons_per_yd3",
+            "type": "number",
+            "description": "Normalised to US short tons (2,000 lb) per cubic yard."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Where the figure was published."
+          },
+          {
+            "name": "document_date",
+            "type": "date",
+            "description": "Date printed on the source; empty when it carries none."
+          },
+          {
+            "name": "recorded_date",
+            "type": "date",
+            "description": "Date the figure was read from that source."
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": "What the figure covers and what it must not be read as."
+          }
+        ]
+      }
+    },
+    {
+      "name": "bulk-density-json",
+      "path": "data/bulk-density.json",
+      "title": "64 published bulk weights and 1 general estimate",
+      "format": "json"
+    },
+    {
+      "name": "gravel-prices-csv",
+      "path": "data/gravel-prices.csv",
+      "title": "64 published bulk gravel list prices",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "supplier",
+            "type": "string",
+            "description": "Yard, quarry or store that published the price."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "City and state."
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product name as the price list writes it."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "pea, clean (washed single-size stone), base (crusher run and road base), river, decorative or dg (decomposed granite)."
+          },
+          {
+            "name": "price_usd",
+            "type": "number",
+            "description": "List price in US dollars, in the unit below."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "ton (US short ton) or yd3 (cubic yard). Never converted into each other."
+          },
+          {
+            "name": "terms",
+            "type": "string",
+            "description": "Pickup, delivery and tax terms as the source states them."
+          },
+          {
+            "name": "printed_date",
+            "type": "string",
+            "description": "Date printed on the price list, as written; empty when it carries none."
+          },
+          {
+            "name": "recorded_date",
+            "type": "date",
+            "description": "Date the price was read from the source."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "The price list or product page."
+          }
+        ]
+      }
+    },
+    {
+      "name": "gravel-prices-json",
+      "path": "data/gravel-prices.json",
+      "title": "64 published bulk gravel list prices",
+      "format": "json"
+    }
+  ]
+}

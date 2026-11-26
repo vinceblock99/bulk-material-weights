@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Bulk material weights and gravel prices, with sources"
+abstract: >-
+  Published weights per cubic yard for gravel, crushed stone, sand, soil,
+  mulch, asphalt and concrete, and published bulk gravel list prices from US
+  suppliers. Every row carries the URL it was read from and the date it was
+  read.
+authors:
+  - name: "Site Measure"
+    website: "https://site-measure.com"
+url: "https://site-measure.com/methodology"
+license: CC-BY-4.0
+version: "2026.11.25"
+date-released: "2026-11-25"
+keywords:
+  - bulk density
+  - gravel
+  - crushed stone
+  - sand
+  - topsoil
+  - mulch
+  - asphalt
+  - concrete
+  - cubic yards to tons
+  - construction materials
+  - open data
